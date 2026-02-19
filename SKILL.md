@@ -3,7 +3,7 @@ name: epistolary-persuasion
 description: Structure communication that addresses difficult issues with communities or individuals, combining theological/principled grounding with pastoral care and practical guidance.
 license: MIT
 metadata:
-  version: 1.0.3917
+  version: 1.0.3918
   author: sethmblack
 repository: https://github.com/sethmblack/paks-skills
 keywords:
